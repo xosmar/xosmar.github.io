@@ -2,7 +2,7 @@
 layout: post
 title: "Hacker News en Español ya tiene APK para Android"
 date: "2026-12-06 18:00:00"
-image: /assets/img/hacker-news-es.jpg
+image: /assets/img/hacker-news-es-android.jpg
 categories: [web, proyectos, herramientas]
 tags: [hacker-news, android, pwa, javascript, github-pages]
 excerpt: "Cómo empaqueté la webapp de Hacker News en Español como TWA para Android y configuré assetlinks.json en GitHub Pages para abrirla a pantalla completa."
