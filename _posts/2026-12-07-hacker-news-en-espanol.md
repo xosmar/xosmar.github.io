@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Hacker News en Español: una webapp ligera con traducción automática y caché local"
-date: 2026-12-06
+date: "2026-12-06 16:00:00"
 image: /assets/img/hacker-news-es.jpg
 categories: [web, proyectos, herramientas]
 tags: [hacker-news, javascript, localstorage, github-pages, traducción]
