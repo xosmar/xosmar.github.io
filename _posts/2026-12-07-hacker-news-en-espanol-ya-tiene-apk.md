@@ -27,5 +27,7 @@ Los ajustes clave fueron:
 
 Con el archivo publicado y verificado, bastó con borrar los datos de la aplicación en Android (o reinstalar el APK) para forzar una nueva comprobación del dominio: desde ese momento la app abre a pantalla completa sin barra de URL.
 
+![Hacker News en Español funcionando en Android a pantalla completa]({{ '/assets/img/hacker-news-es-android.jpg' | relative_url }})
+
 * **Webapp:** [https://xosmar.github.io/hacker-news-es/](https://xosmar.github.io/hacker-news-es/)
 * **APK para Android:** Disponible en las [Releases del repositorio en GitHub](https://github.com/xosmar/hacker-news-es/releases/latest) (permite instalar el `.apk` directamente en Android tras autorizar la instalación desde el navegador o gestor de archivos)
