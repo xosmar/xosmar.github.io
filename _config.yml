@@ -4,3 +4,5 @@ url: "https://xosmar.github.io"
 baseurl: ""
 permalink: /notas/:year/:month/:day/:title/
 markdown: kramdown
+include:
+  - .well-known
