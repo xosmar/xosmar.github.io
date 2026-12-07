@@ -179,6 +179,29 @@ body {
   font-size: 0.9rem;
 }
 
+.featured-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #d4d4d8;
+  background-color: #ffffff;
+  color: #18181b;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.btn-secondary:hover {
+  border-color: #ff6600;
+}
+
 .card-link {
   color: var(--text);
   text-decoration: none;
