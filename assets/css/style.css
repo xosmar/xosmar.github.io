@@ -370,6 +370,12 @@ body {
   border: 1px solid var(--border);
 }
 
+.post-content img.post-img-mobile {
+  max-width: 340px;
+  width: 100%;
+  margin: 24px auto;
+}
+
 /* Footer */
 .site-footer {
   margin-top: 64px;
