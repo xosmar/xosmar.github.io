@@ -21,7 +21,7 @@ En este artículo te cuento qué hace la herramienta y cómo está resuelta su a
 * **Cálculo automático de Hacienda:** si toca un premio grande, la web aplica directamente la normativa fiscal vigente (exención de los primeros 40.000 € por décimo —2.000 € por cada euro jugado— y retención del 20 % sobre el resto) para mostrar tanto el premio bruto como el neto real.
 * **Balance y compartir:** resume el total invertido frente al total ganado y permite enviar el resultado por WhatsApp con un toque.
 
-* ![MiBombo]({{ '/assets/img/mibombo-portada.jpg' | relative_url }})
+![MiBombo]({{ '/assets/img/mibombo-portada.jpg' | relative_url }})
 
 ## El reto técnico: evitar bloqueos CORS y proteger la API Key
 
