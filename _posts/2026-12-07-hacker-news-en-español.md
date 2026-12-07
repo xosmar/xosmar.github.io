@@ -5,6 +5,7 @@ date: 2026-12-06
 image: /assets/img/hacker-news-es.jpg
 categories: [web, proyectos, herramientas]
 tags: [hacker-news, javascript, localstorage, github-pages, traducción]
+excerpt: "Webapp ligera de Hacker News en español con traducción automática, caché local, modo oscuro y despliegue en GitHub Pages."
 ---
 
 Hace unos días me planteé tener una forma cómoda de leer Hacker News directamente en español sin depender de extensiones pesadas ni de suscripciones: una webapp sencilla, en un único archivo `index.html`, que tirara de la API oficial y tradujera tanto los titulares como los hilos de comentarios sobre la marcha.
