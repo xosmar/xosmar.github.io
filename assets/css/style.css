@@ -54,7 +54,17 @@ body {
   font-size: 1.05rem;
 }
 
-.brand-logo { width: 28px; height: 28px; display: block; mix-blend-mode: multiply; }
+.brand-logo {
+  width: 28px;
+  height: 28px;
+  display: block;
+  mix-blend-mode: multiply;
+}
+
+[data-theme="dark"] .brand-logo {
+  mix-blend-mode: normal;
+  border-radius: 6px;
+}
 
 .site-nav { display: flex; align-items: center; gap: 18px; }
 
