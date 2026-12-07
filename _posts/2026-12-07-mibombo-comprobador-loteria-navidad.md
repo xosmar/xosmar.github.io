@@ -12,8 +12,6 @@ Cada 22 de diciembre se repite la misma historia: webs saturadas, anuncios invas
 
 En este artículo te cuento qué hace la herramienta y cómo está resuelta su arquitectura técnica para funcionar sin servidor propio y sin bloqueos de navegador (CORS).
 
-![MiBombo]({{ '/assets/img/mibombo-portada.jpg' | relative_url }})
-
 ## ¿Qué es MiBombo?
 
 **MiBombo** es una cartera personal pensada para llevar el control de tus décimos y participaciones del Sorteo Extraordinario de Navidad:
@@ -37,10 +35,11 @@ Para esquivar ambos problemas sin pagar un servidor, **MiBombo** divide el traba
 1. **Un robot en Python (`scripts/actualizar.py`):** ejecutado periódicamente mediante **GitHub Actions** cada 15 minutos durante la mañana del 22 de diciembre. Este script lee la clave privada desde los *Secrets* de GitHub, consulta los resultados oficiales en la API y guarda un archivo estático `premios.json` dentro del propio repositorio.
 2. **Una interfaz ligera (`index.html`):** la web pública nunca habla con servicios externos; simplemente lee su propio archivo `./premios.json`. Esto garantiza cargas instantáneas, cero errores de CORS y resistencia total ante picos de tráfico.
 
-## Pruébalo tú mismo
+## Pruébalo tú mismo o descarga la App
 
-Puedes probar la aplicación en directo desde aquí:
+Puedes usar **MiBombo** directamente desde cualquier navegador (y añadirla a la pantalla de inicio en iPhone o Android) o descargar el instalador nativo para Android:
 
-👉 **[Abrir MiBombo](https://xosmar.github.io/mibombo/)**
+* 🌐 **Versión Web / PWA (iOS, Android y PC):** [Abrir MiBombo](https://xosmar.github.io/mibombo/)
+* 📱 **App Android (.apk):** [Descargar última versión desde GitHub Releases](https://github.com/xosmar/mibombo/releases/latest)
 
-*(Nota: recuerda contrastar siempre cualquier premio con la lista oficial de Loterías y Apuestas del Estado).*
+*(Nota: al instalar el archivo `.apk` fuera de Google Play, Android te pedirá confirmar el permiso de instalación desde orígenes desconocidos. Recuerda contrastar siempre cualquier premio con la lista oficial de Loterías y Apuestas del Estado).*
