@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% if page.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%23e51c23' d='M12 20h18l14 22 14-22h16l14 60H70l-7-32-13 20-6-9-14 21H12l20-30z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="{{ '/' | relative_url }}" class="brand">
+        <svg class="brand-logo" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path fill="#e51c23" d="M12 20h18l14 22 14-22h16l14 60H70l-7-32-13 20-6-9-14 21H12l20-30z"/>
+        </svg>
+        <span class="brand-name">{{ site.title }}</span>
+      </a>
+
+      <nav class="site-nav">
+        <a href="{{ '/' | relative_url }}" class="nav-link {% if page.url == '/' %}active{% endif %}">Inicio</a>
+        <a href="{{ '/#notas' | relative_url }}" class="nav-link">Notas</a>
+        <a href="{{ '/#sobre-mi' | relative_url }}" class="nav-link">Sobre mí</a>
+        <button id="theme-toggle" class="theme-btn" aria-label="Cambiar tema">☾</button>
+      </nav>
+    </header>
+
+    <main>
+      {{ content }}
+    </main>
+
+    <footer class="site-footer">
+      <span>© {{ "now" | date: "%Y" }} {{ site.title }}</span>
+      <a href="https://github.com/xosmar" target="_blank" rel="noopener">GitHub</a>
+    </footer>
+  </div>
+
+  <script>
+    const btn = document.getElementById('theme-toggle');
+    const savedTheme = localStorage.getItem('theme') || 'light';
+    if (savedTheme === 'dark') {
+      document.documentElement.setAttribute('data-theme', 'dark');
+      btn.textContent = '☀';
+    }
+    btn.addEventListener('click', () => {
+      const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      const next = isDark ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+      btn.textContent = next === 'dark' ? '☀' : '☾';
+    });
+  </script>
+</body>
+</html>

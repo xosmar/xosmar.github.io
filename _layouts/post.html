@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<article class="post-article">
+  <a href="{{ '/' | relative_url }}" class="back-link">← Volver al inicio</a>
+  <header class="post-header">
+    <time class="post-date">{{ page.date | date: "%d/%m/%Y" }}</time>
+    <h1 class="post-title">{{ page.title }}</h1>
+  </header>
+  <div class="post-content">
+    {{ content }}
+  </div>
+</article>

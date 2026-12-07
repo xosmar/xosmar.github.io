@@ -1,0 +1,6 @@
+title: XOSMAR
+description: Web apps rápidas, minimalistas y sin distracciones.
+url: "https://xosmar.github.io"
+baseurl: ""
+permalink: /notas/:year/:month/:day/:title/
+markdown: kramdown
