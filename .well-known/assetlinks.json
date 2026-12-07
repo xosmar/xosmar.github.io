@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.xosmar.twa",
+      "sha256_cert_fingerprints": [
+        "F0:32:26:82:09:E1:9B:1D:FA:55:71:90:0A:32:29:6A:6E:F7:60:93:A9:C6:73:A1:B7:6C:B5:60:6E:1F:3D:62"
+      ]
+    }
+  }
+]
