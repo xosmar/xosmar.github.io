@@ -1,0 +1,25 @@
+{
+  "name": "Hacker News en Español",
+  "short_name": "HN Español",
+  "description": "Lector minimalista de Hacker News con traducción automática al español y caché local.",
+  "start_url": "/hacker-news-es/",
+  "scope": "/hacker-news-es/",
+  "display": "standalone",
+  "background_color": "#f6f6ef",
+  "theme_color": "#ff6600",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/hacker-news-es/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/hacker-news-es/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
